@@ -1,16 +1,16 @@
-## Hi there 👋
+# Howdy, I'm Voppom85 🎯
 
-<!--
-**Voppom85/Voppom85** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I break things, then fix them. Programmer.
 
-Here are some ideas to get you started:
+> Hello! Building tools I wish existed. Mostly R. Loves gardening and writing. 🎲 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Learning Swedish & French
+- Enjoys reading
+- Always up for a good book recommendation
+- self-hosting
+- side projects
+- ⚡ Into board games
+- 🌱 Learning Vietnamese and Slovak
+- JavaScript & React, Perl, C++ & Python, R, Go & PostgreSQL
+
+_Always happy to talk shop._
